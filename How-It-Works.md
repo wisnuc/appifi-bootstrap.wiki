@@ -24,4 +24,6 @@ appifi bootstrap, by itself, may be updated. But a simple logic is used. If a ne
 * launch it
 
 
+# Dependencies
 
+node.js
