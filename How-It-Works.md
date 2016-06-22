@@ -9,8 +9,8 @@ There is an installation folder for appifi to work. Each time the user choose to
 ```
 /wisnuc
   /appifi          # appifi installation/working folder
-  /appifi-cache    # appifi tarballs
-  /appifi-config   # appifi configuration file
+  /appifi-tarball  # appifi tarballs
+  /appifi-tmp      # appifi configuration file
   /bootstrap       # appifi bootstrap working folder
     /tmp           # tmp folder for appifi bootstrap
   /bootstrap-cache # appifi bootstrap tarballs
